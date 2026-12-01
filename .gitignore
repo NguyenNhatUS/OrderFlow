@@ -35,3 +35,4 @@ target/
 *.log
 .idea/
 .vscode/
+CICD_DEPLOY_ROADMAP.md
