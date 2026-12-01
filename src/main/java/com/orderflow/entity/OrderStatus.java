@@ -1,4 +1,4 @@
-package com.orderflow.orderflow_api.entity;
+package com.orderflow.entity;
 
 public enum OrderStatus {
     PENDING, CONFIRMED, SHIPPED, CANCELLED

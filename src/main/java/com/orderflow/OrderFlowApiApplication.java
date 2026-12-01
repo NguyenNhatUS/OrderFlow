@@ -1,13 +1,13 @@
-package com.orderflow.orderflow_api;
+package com.orderflow;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class OrderflowApiApplication {
+public class OrderFlowApiApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(OrderflowApiApplication.class, args);
+		SpringApplication.run(OrderFlowApiApplication.class, args);
 	}
 
 }

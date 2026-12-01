@@ -36,3 +36,4 @@ target/
 .idea/
 .vscode/
 CICD_DEPLOY_ROADMAP.md
+PLAN.md

@@ -1,6 +1,6 @@
-package com.orderflow.orderflow_api.repository;
+package com.orderflow.repository;
 
-import com.orderflow.orderflow_api.entity.Order;
+import com.orderflow.entity.Order;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface OrderRepository extends JpaRepository<Order, Long> {
