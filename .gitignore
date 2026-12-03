@@ -37,4 +37,4 @@ target/
 .vscode/
 CICD_DEPLOY_ROADMAP.md
 PLAN.md
-PART1_THEORY.md
+docs/
